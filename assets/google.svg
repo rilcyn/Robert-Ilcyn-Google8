@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="48" viewBox="0 0 96 32">
+<rect width="96" height="32" rx="10" fill="#0b1020" stroke="#1a2440"/>
+<g transform="translate(8,6)" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="18">
+  <text x="0" y="18" fill="#4285F4">G</text>
+  <text x="16" y="18" fill="#DB4437">o</text>
+  <text x="28" y="18" fill="#F4B400">o</text>
+  <text x="40" y="18" fill="#4285F4">g</text>
+  <text x="52" y="18" fill="#0F9D58">l</text>
+  <text x="58" y="18" fill="#DB4437">e</text>
+</g>
+</svg>
